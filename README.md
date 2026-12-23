@@ -65,8 +65,8 @@ fake-news-detection/
 Clone the repository:
 
 ```bash
-git clone https://github.com/Dapsin19/fake-news-detection-ai.git
-cd fake-news-detection-ai
+git clone https://github.com/Dapsin19/Transformer-NLP-Fake-News-Detection-with-Explainability.git
+cd Transformer-NLP-Fake-News-Detection-with-Explainability
 ```
 
 Install the required packages:
